@@ -1,0 +1,431 @@
+{
+ "criteria": {
+  "maxPrice": 1000000,
+  "minUnits": 3
+ },
+ "lastScan": "Dec 30, 2026, 3:00 AM ET",
+ "properties": [
+  {
+   "address": "8-10 School St",
+   "badges": [
+    "PRICE CUT"
+   ],
+   "cap": 6.9,
+   "flag": "Best local option: actual rents, below-market upside, ~95 days on market with cuts. Review contamination-impact letter for the lot next door before offering; confirm who pays oil heat.",
+   "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-720,h-440,fo-center,e-sharpen-1/73582694_0_1024.jpg",
+   "key": "school",
+   "price": 899900,
+   "rank": 1,
+   "rent": 7580,
+   "rentType": "actual",
+   "section": "local",
+   "town": "Amesbury",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/8-10-School-St-Amesbury-MA-01913/2079047816_zpid/",
+   "yield": 4.6
+  },
+  {
+   "address": "80 E. Main St",
+   "badges": [
+    "PRICE CUT"
+   ],
+   "cap": 5.1,
+   "flag": "Cheapest per unit locally, tenants pay heat/electric. Very old building, sparse listing \u2014 condition is the whole question.",
+   "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-1600,h-1067,fo-center,e-sharpen-1,pr-true/73597245_0_1024.jpg",
+   "key": "emain",
+   "price": 869900,
+   "rank": 2,
+   "rent": 5590,
+   "rentType": "actual",
+   "section": "local",
+   "town": "Merrimac",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/80-E-Main-St-Merrimac-MA-01860/59881244_zpid/",
+   "yield": 3.4
+  },
+  {
+   "address": "108 Central Ave",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 5.6,
+   "flag": "3 apartments + cottage (vacant; potential ~$7,400+/mo leased). Pending since late Nov; flood zone, flood insurance currently $1,168/yr. Best $/unit locally \u2014 backup position.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73594263/6dd28e9b.jpeg",
+   "key": "central",
+   "price": 795000,
+   "rank": 3,
+   "rent": 5800,
+   "rentType": "actual",
+   "section": "local",
+   "town": "Salisbury",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/108-Central-Ave-Salisbury-MA-01952/336965135_zpid/",
+   "yield": 3.3
+  },
+  {
+   "address": "8-10 School St",
+   "badges": [
+    "PRICE CUT"
+   ],
+   "cap": 6.9,
+   "flag": "Only local 4-unit at this yield with actual rents. Contamination letter + oil-heat payer are the gates.",
+   "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-720,h-440,fo-center,e-sharpen-1/73582694_0_1024.jpg",
+   "key": "school",
+   "price": 899900,
+   "rank": 1,
+   "rent": 7580,
+   "rentType": "actual",
+   "section": "overall",
+   "town": "Amesbury",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/8-10-School-St-Amesbury-MA-01913/2079047816_zpid/",
+   "yield": 4.6
+  },
+  {
+   "address": "98 North St",
+   "badges": [],
+   "cap": 6.6,
+   "flag": "1 commercial + 3 residential. Verify commercial lease and which units are delivered vacant.",
+   "image": null,
+   "key": "north",
+   "price": 950000,
+   "rank": 2,
+   "rent": 7750,
+   "rentType": "actual",
+   "section": "overall",
+   "town": "Salem",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/98-North-St-Salem-MA-01970/56126316_zpid/",
+   "yield": 4.3
+  },
+  {
+   "address": "11 Hutchinson Ct",
+   "badges": [
+    "NEW"
+   ],
+   "cap": 7.1,
+   "flag": "Highest conservative yield on mostly-actual rents (2 actual + 1 vacant at market). Price right at the cap; management intensity is the trade.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73593455/83dcefb7.jpeg",
+   "key": "hutchinson",
+   "price": 999990,
+   "rank": 3,
+   "rent": 8225,
+   "rentType": "mixed",
+   "section": "overall",
+   "town": "Lynn",
+   "units": 3,
+   "url": "https://www.coldwellbankerhomes.com/ma/lynn/11-hutchinson-ct/pid_74377221/",
+   "yield": 5.2
+  },
+  {
+   "address": "12 6th Ave",
+   "badges": [],
+   "cap": 6.8,
+   "flag": "Best Haverhill value-add: 2 units vacant, set your own rents. 1870 building, present condition \u2014 inspect structure/systems and verify legal use.",
+   "image": "https://media.binderre.com/listings/12-6th-ave-haverhill-ma-01830-1-medium.jpg",
+   "key": "sixth",
+   "price": 839900,
+   "rank": 4,
+   "rent": 6700,
+   "rentType": "estimated",
+   "section": "overall",
+   "town": "Haverhill",
+   "units": 3,
+   "url": "https://www.coldwellbankerhomes.com/ma/haverhill/12-6th-ave/pid_74883724/",
+   "yield": 4.3
+  },
+  {
+   "address": "32 Clinton St",
+   "badges": [
+    "NEW"
+   ],
+   "cap": 6.2,
+   "flag": "Fully renovated, new heating systems. $4,000 actual + vacant unit estimated $2,560 \u2014 verify vacant-unit rent.",
+   "image": "https://media.binderre.com/listings/32-clinton-st-lynn-ma-01902-1-full.jpg",
+   "key": "clinton",
+   "price": 879900,
+   "rank": 5,
+   "rent": 6560,
+   "rentType": "mixed",
+   "section": "overall",
+   "town": "Lynn",
+   "units": 3,
+   "url": "https://www.coldwellbankerhomes.com/ma/lynn/32-clinton-st/pid_74791319/",
+   "yield": 4.2
+  },
+  {
+   "address": "49 Camden St",
+   "badges": [],
+   "cap": 7.4,
+   "flag": "Renovated, lead certified. Disclosed flood zone \u2014 flood quote/elevation certificate gates everything.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73566739/83dcefb7.jpeg",
+   "key": "camden",
+   "price": 989000,
+   "rank": 6,
+   "rent": 8400,
+   "rentType": "mixed",
+   "section": "overall",
+   "town": "Lynn",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/49-Camden-St-Lynn-MA-01905/56070963_zpid/",
+   "yield": 4.5
+  },
+  {
+   "address": "8 West Ave",
+   "badges": [
+    "NEW",
+    "PRICE CUT"
+   ],
+   "cap": 8.9,
+   "flag": "Cheapest Salem 3-family, highest paper yield \u2014 but as-is renovation, first-floor heat not working. Only if scope is truly light cosmetic.",
+   "image": "https://photos.zillowstatic.com/fp/01f61b98b3059ffbfad64cfe2079fdcf-p_e.webp",
+   "key": "west",
+   "price": 735000,
+   "rank": 7,
+   "rent": 7680,
+   "rentType": "estimated",
+   "section": "overall",
+   "town": "Salem",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/8-West-Ave-Salem-MA-01970/56122740_zpid/",
+   "yield": 5.8
+  },
+  {
+   "address": "251 Jefferson Ave",
+   "badges": [
+    "NEW",
+    "PRICE CUT"
+   ],
+   "cap": 7.4,
+   "flag": "Cut from $995,000, delivered vacant, separate systems. Knob-and-tube, lead, 15-year rubber roof \u2014 scope decides.",
+   "image": "https://media.binderre.com/listings/251-jefferson-ave-salem-ma-01970-1-full.jpg",
+   "key": "jefferson",
+   "price": 849900,
+   "rank": 8,
+   "rent": 7680,
+   "rentType": "estimated",
+   "section": "overall",
+   "town": "Salem",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/251-Jefferson-Ave-Salem-MA-01970/56120007_zpid/",
+   "yield": 4.8
+  },
+  {
+   "address": "4 Avon Pl",
+   "badges": [
+    "NEW",
+    "PRICE CUT"
+   ],
+   "cap": 6.7,
+   "flag": "~83 days on market, seller credit mentioned. No leases, rents undisclosed \u2014 rent-roll verification is everything.",
+   "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-720,h-440,fo-center,e-sharpen-1/73610521_0_1024.jpg",
+   "key": "avon",
+   "price": 805000,
+   "rank": 9,
+   "rent": 6300,
+   "rentType": "estimated",
+   "section": "overall",
+   "town": "Haverhill",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/4-Avon-Pl-Haverhill-MA-01832/56051370_zpid/",
+   "yield": 4.3
+  },
+  {
+   "address": "73 Woodman St",
+   "badges": [
+    "NEW"
+   ],
+   "cap": 5.4,
+   "flag": "Actual below-market rents, lead certificates, updates claimed, ~188 days on market = leverage. Needs rent growth or a price cut.",
+   "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-720,h-440,fo-center,e-sharpen-1/73541345_0_1024.jpg",
+   "key": "woodman",
+   "price": 965000,
+   "rank": 10,
+   "rent": 6300,
+   "rentType": "actual",
+   "section": "overall",
+   "town": "Lynn",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/73-Woodman-St-Lynn-MA-01905/56070382_zpid/",
+   "yield": 3.7
+  },
+  {
+   "address": "122 Foster St",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 7.2,
+   "flag": "3 residential + commercial. Pending since Oct 12 \u2014 long pending, fall-through watch. Best backup on the board.",
+   "image": null,
+   "key": "foster",
+   "price": 950000,
+   "rank": 1,
+   "rent": 8150,
+   "rentType": "actual",
+   "section": "backups",
+   "town": "Peabody",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/122-Foster-St-Peabody-MA-01960/56112047_zpid/",
+   "yield": 5.0
+  },
+  {
+   "address": "108 Central Ave",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 5.6,
+   "flag": "3 apartments + vacant cottage. Pending since late Nov; flood insurance $1,168/yr.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73594263/6dd28e9b.jpeg",
+   "key": "central",
+   "price": 795000,
+   "rank": 2,
+   "rent": 5800,
+   "rentType": "actual",
+   "section": "backups",
+   "town": "Salisbury",
+   "units": 4,
+   "url": "https://www.zillow.com/homedetails/108-Central-Ave-Salisbury-MA-01952/336965135_zpid/",
+   "yield": 3.3
+  },
+  {
+   "address": "54 6th Ave",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 7.5,
+   "flag": "Contingent Dec 27 after multiple offers.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73610034/1ad5be0d.jpeg",
+   "key": "fiftyfour",
+   "price": 749900,
+   "rank": 3,
+   "rent": 6630,
+   "rentType": "estimated",
+   "section": "backups",
+   "town": "Haverhill",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/54-6th-Ave-Haverhill-MA-01830/56056920_zpid/",
+   "yield": 4.9
+  },
+  {
+   "address": "16 Gilbert Ave",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 8.3,
+   "flag": "Pending since late Oct at a cut price \u2014 long-pending watch.",
+   "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73565374/83dcefb7.jpeg",
+   "key": "gilbert",
+   "price": 639900,
+   "rank": 4,
+   "rent": 6300,
+   "rentType": "estimated",
+   "section": "backups",
+   "town": "Haverhill",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/16-Gilbert-Ave-Haverhill-MA-01832/56051450_zpid/",
+   "yield": 5.3
+  },
+  {
+   "address": "14 Summit Ave",
+   "badges": [
+    "PENDING"
+   ],
+   "cap": 6.1,
+   "flag": "Vacant, pending since Sep 11 (very long); 1795 building, 2 heating zones \u2014 diligence-heavy if it falls through.",
+   "image": "https://media.mlspin.com/photo.aspx?mls=73561611&n=0",
+   "key": "summit",
+   "price": 900000,
+   "rank": 5,
+   "rent": 7200,
+   "rentType": "estimated",
+   "section": "backups",
+   "town": "Beverly",
+   "units": 4,
+   "url": "https://steve-novak.com/property/14-summit-ave-beverly-ma-01915-4-bed-4-bath-for-sale-73561611/",
+   "yield": 3.3
+  },
+  {
+   "address": "366 Main St",
+   "badges": [
+    "OVER $1M",
+    "PRICE CUT"
+   ],
+   "cap": 6.6,
+   "flag": "Renovated, ~135 days on market, $109k of cuts \u2014 most negotiable stretch. Verify flip permits/flood/parking.",
+   "image": "https://media.mlspin.com/photo.aspx?mls=73564309&n=18",
+   "key": "main366",
+   "price": 1139999,
+   "rank": 1,
+   "rent": 8500,
+   "rentType": "actual",
+   "section": "stretch",
+   "town": "Gloucester",
+   "units": 3,
+   "url": "https://www.coldwellbankerhomes.com/ma/gloucester/366-main-st/pid_73100291/",
+   "yield": 4.7
+  },
+  {
+   "address": "253 Main St",
+   "badges": [
+    "OVER $1M"
+   ],
+   "cap": 5.7,
+   "flag": "2-family + ADU, vacant, turnkey gut renovation, zero rehab \u2014 quality stretch, not yield. Taxes will reassess up.",
+   "image": "https://homeshiftteam.com/images/property/73478020/im_73478020-0.webp",
+   "key": "main253",
+   "price": 1074995,
+   "rank": 2,
+   "rent": 7100,
+   "rentType": "estimated",
+   "section": "stretch",
+   "town": "Amesbury",
+   "units": 3,
+   "url": "https://www.zillow.com/homedetails/253-Main-St-Amesbury-MA-01913/56906211_zpid/",
+   "yield": 3.8
+  },
+  {
+   "address": "19 Essex St",
+   "badges": [
+    "OVER $1M",
+    "BACK ON MARKET"
+   ],
+   "cap": 6.4,
+   "flag": "Claimed actual rents; deal fell through once, back with $100k cut. Only if budget flexes materially.",
+   "image": "https://media.mlspin.com/photo.aspx?mls=73564888&n=0",
+   "key": "essex19",
+   "price": 1300000,
+   "rank": 3,
+   "rent": 10425,
+   "rentType": "actual",
+   "section": "stretch",
+   "town": "Beverly",
+   "units": 5,
+   "url": "https://www.coldwellbankerhomes.com/ma/beverly/19-essex-st/pid_73121103/",
+   "yield": 4.4
+  }
+ ],
+ "sections": [
+  {
+   "id": "local",
+   "label": "Amesbury / Newburyport / Ipswich area",
+   "note": "Only 2 active qualifiers locally. Newburyport, Ipswich, Georgetown, Groveland, Rowley, and Salisbury have zero active 3+ unit listings under $1M."
+  },
+  {
+   "id": "overall",
+   "label": "Best overall \u2014 any town",
+   "note": ""
+  },
+  {
+   "id": "backups",
+   "label": "Backups worth a position",
+   "note": "Pending/contingent \u2014 worth a backup position in case the deal falls through."
+  },
+  {
+   "id": "stretch",
+   "label": "Over-budget stretches",
+   "note": "Clearly over $1M \u2014 only if budget flexes."
+  }
+ ],
+ "subtitle": "Under $1M \u00b7 3+ units",
+ "title": "Multifamily Scan"
+}
