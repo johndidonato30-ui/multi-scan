@@ -3,7 +3,7 @@
   "maxPrice": 1000000,
   "minUnits": 3
  },
- "lastScan": "Dec 30, 2026, 3:00 AM ET",
+ "lastScan": "Jan 2, 2027, 3:00 AM ET",
  "properties": [
   {
    "address": "8-10 School St",
@@ -100,9 +100,7 @@
   },
   {
    "address": "11 Hutchinson Ct",
-   "badges": [
-    "NEW"
-   ],
+   "badges": [],
    "cap": 7.1,
    "flag": "Highest conservative yield on mostly-actual rents (2 actual + 1 vacant at market). Price right at the cap; management intensity is the trade.",
    "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73593455/83dcefb7.jpeg",
@@ -136,9 +134,7 @@
   },
   {
    "address": "32 Clinton St",
-   "badges": [
-    "NEW"
-   ],
+   "badges": [],
    "cap": 6.2,
    "flag": "Fully renovated, new heating systems. $4,000 actual + vacant unit estimated $2,560 \u2014 verify vacant-unit rent.",
    "image": "https://media.binderre.com/listings/32-clinton-st-lynn-ma-01902-1-full.jpg",
@@ -173,7 +169,6 @@
   {
    "address": "8 West Ave",
    "badges": [
-    "NEW",
     "PRICE CUT"
    ],
    "cap": 8.9,
@@ -193,7 +188,6 @@
   {
    "address": "251 Jefferson Ave",
    "badges": [
-    "NEW",
     "PRICE CUT"
    ],
    "cap": 7.4,
@@ -213,7 +207,6 @@
   {
    "address": "4 Avon Pl",
    "badges": [
-    "NEW",
     "PRICE CUT"
    ],
    "cap": 6.7,
@@ -232,9 +225,7 @@
   },
   {
    "address": "73 Woodman St",
-   "badges": [
-    "NEW"
-   ],
+   "badges": [],
    "cap": 5.4,
    "flag": "Actual below-market rents, lead certificates, updates claimed, ~188 days on market = leverage. Needs rent growth or a price cut.",
    "image": "https://ik.imagekit.io/ad1a5dftza/tr:di-noimageavailable.png,w-720,h-440,fo-center,e-sharpen-1/73541345_0_1024.jpg",
@@ -250,25 +241,6 @@
    "yield": 3.7
   },
   {
-   "address": "122 Foster St",
-   "badges": [
-    "PENDING"
-   ],
-   "cap": 7.2,
-   "flag": "3 residential + commercial. Pending since Oct 12 \u2014 long pending, fall-through watch. Best backup on the board.",
-   "image": null,
-   "key": "foster",
-   "price": 950000,
-   "rank": 1,
-   "rent": 8150,
-   "rentType": "actual",
-   "section": "backups",
-   "town": "Peabody",
-   "units": 4,
-   "url": "https://www.zillow.com/homedetails/122-Foster-St-Peabody-MA-01960/56112047_zpid/",
-   "yield": 5.0
-  },
-  {
    "address": "108 Central Ave",
    "badges": [
     "PENDING"
@@ -278,7 +250,7 @@
    "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73594263/6dd28e9b.jpeg",
    "key": "central",
    "price": 795000,
-   "rank": 2,
+   "rank": 1,
    "rent": 5800,
    "rentType": "actual",
    "section": "backups",
@@ -297,7 +269,7 @@
    "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73610034/1ad5be0d.jpeg",
    "key": "fiftyfour",
    "price": 749900,
-   "rank": 3,
+   "rank": 2,
    "rent": 6630,
    "rentType": "estimated",
    "section": "backups",
@@ -316,7 +288,7 @@
    "image": "https://dvvjkgh94f2v6.cloudfront.net/6a24dcf8/73565374/83dcefb7.jpeg",
    "key": "gilbert",
    "price": 639900,
-   "rank": 4,
+   "rank": 3,
    "rent": 6300,
    "rentType": "estimated",
    "section": "backups",
@@ -335,7 +307,7 @@
    "image": "https://media.mlspin.com/photo.aspx?mls=73561611&n=0",
    "key": "summit",
    "price": 900000,
-   "rank": 5,
+   "rank": 4,
    "rent": 7200,
    "rentType": "estimated",
    "section": "backups",
@@ -402,6 +374,26 @@
    "units": 5,
    "url": "https://www.coldwellbankerhomes.com/ma/beverly/19-essex-st/pid_73121103/",
    "yield": 4.4
+  },
+  {
+   "address": "18 Warren St",
+   "badges": [
+    "NEW",
+    "OVER $1M"
+   ],
+   "cap": 4.1,
+   "flag": "Listed Jan 1. Clean 3-family, separate utilities, 6+ parking + 2-car garage. Actual rents only $1,700 + $1,600 with 2nd floor vacant (est. ~$2,400) - below-market upside, thin yield at ask.",
+   "image": "https://media.mlspin.com/photo.aspx?mls=73612217&n=0",
+   "key": "warren",
+   "price": 1075000,
+   "rank": 4,
+   "rent": 5700,
+   "rentType": "mixed",
+   "section": "stretch",
+   "town": "Peabody",
+   "units": 3,
+   "url": "https://bmnboston.com/property/73612217/",
+   "yield": 3.3
   }
  ],
  "sections": [
